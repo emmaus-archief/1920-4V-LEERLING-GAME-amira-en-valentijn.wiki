@@ -1,1 +1,1 @@
-# [GAME VERSLAG](https://github.com/informatica-emmauscollege/1920-4V-LEERLING-GAME-amira-en-valentijn/wiki/Game-verslag)
+# [GAME VERSLAG (KLIK HIER)](https://github.com/informatica-emmauscollege/1920-4V-LEERLING-GAME-amira-en-valentijn/wiki/Game-verslag)
